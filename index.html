@@ -1,29 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>who am i?</title>
-  <link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500&display=swap" rel="stylesheet">
+  <title>aryan's arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="assets/images/Heart Love Always Wins.ico" type="image/x-icon">
 </head>
-<body>
-  <nav>
-    <a href="index.html" class="nav-link">who am i?</a>
-    <a href="quotes.html" class="nav-link">quoteyard</a>
-    <a href="til.html" class="nav-link">til</a>
-  </nav>
 
-  <section class="hero">
-    <div class="hero-content">
-      <h1>who am i?</h1>
-      <p><i>still figuring it out, but making it look good meanwhile.</i></p>
-      <img src="assets/images/aryan profile.jpeg" alt="Hero Image" class="hero-image">
+<body data-page="home">
+  <header class="site-header header-hidden" id="site-header">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">aryan rath</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="creations.html" class="nav-link">creations</a>
+        <a href="quotes.html" class="nav-link">quoteyard</a>
+        <a href="til.html" class="nav-link">til</a>
+      </nav>
     </div>
-  </section>
+  </header>
+
+  <main class="page-wrap">
+    <!-- Full-screen blank landing -->
+    <section class="landing-screen" aria-label="Welcome">
+      <h1 class="landing-title">welcome to <em>aryan's arena</em></h1>
+    </section>
+
+    <!-- Revealed on scroll: Socials -->
+    <section class="socials-section" aria-label="Social links">
+      <h2 class="socials-heading">find me around</h2>
+      <div class="socials-row">
+        <a href="#ig" data-social="ig" target="_blank" rel="noopener noreferrer" class="social-link"
+          aria-label="Instagram">
+          <span class="social-icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </span>
+          <span>instagram</span>
+        </a>
+
+        <a href="#x" data-social="x" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X">
+          <span class="social-icon-circle">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+          </span>
+          <span>x</span>
+        </a>
+
+        <a href="#substack" data-social="substack" target="_blank" rel="noopener noreferrer" class="social-link"
+          aria-label="Substack">
+          <span class="social-icon-circle">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z" />
+            </svg>
+          </span>
+          <span>substack</span>
+        </a>
+
+        <a href="#linkedin" data-social="linkedin" target="_blank" rel="noopener noreferrer" class="social-link"
+          aria-label="LinkedIn">
+          <span class="social-icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </span>
+          <span>linkedin</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Stacked Photo Deck (swipe left / right only) -->
+    <section class="gallery-section" aria-label="Photo stack">
+      <h2 class="section-heading">Pictures I Like</h2>
+      <div class="deck-wrap">
+        <div class="deck-stack" id="deck-stack" aria-label="Swipeable photo stack"></div>
+        <div class="deck-controls">
+          <button class="deck-btn" id="deck-prev" type="button" aria-label="Previous photo">←</button>
+          <span class="deck-count" id="deck-count">1 / 15</span>
+          <button class="deck-btn" id="deck-next" type="button" aria-label="Next photo">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom: my fav quotes generator -->
+    <section class="quote-section" aria-label="Favorite quotes">
+      <aside class="quote-box" aria-live="polite">
+        <div class="quote-box-head">
+          <span class="quote-box-label">my fav quotes</span>
+          <button class="quote-next-btn" id="quote-next-btn" type="button">another one</button>
+        </div>
+        <p class="quote-box-text" id="quote-box-text">"When in doubt, follow your curiosity. It never lies, and it knows
+          more than you do about what's worth paying attention to."</p>
+        <p class="quote-box-author" id="quote-box-author">— Paul Graham</p>
+      </aside>
+    </section>
+
+    <footer class="site-footer">
+      <span>aryan rath</span>
+      <div class="footer-links">
+        <a href="#ig" data-social="ig" target="_blank" rel="noopener noreferrer">ig</a>
+        <a href="#x" data-social="x" target="_blank" rel="noopener noreferrer">x</a>
+        <a href="#substack" data-social="substack" target="_blank" rel="noopener noreferrer">substack</a>
+        <a href="#linkedin" data-social="linkedin" target="_blank" rel="noopener noreferrer">linkedin</a>
+      </div>
+    </footer>
+  </main>
 
   <script src="script.js"></script>
 </body>
+
 </html>
